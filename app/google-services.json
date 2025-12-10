@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "487884715996",
+    "firebase_url": "https://dbpmob057-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dbpmob057",
+    "storage_bucket": "dbpmob057.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487884715996:android:2bcd2a4e7109f643a90119",
+        "android_client_info": {
+          "package_name": "com.chandra.prak8_057"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbK15xsBKTcmqRUazzMtwQgM37QchZccE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
